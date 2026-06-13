@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Reservation System",
+  "description": "An interactive, elegant hotel reservation system designed with Java object-oriented programming principles and persistent flat-file database storage.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

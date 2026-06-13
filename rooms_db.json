@@ -1,0 +1,144 @@
+[
+  {
+    "roomNo": 101,
+    "category": "Standard",
+    "basePrice": 3500,
+    "capacity": 2,
+    "isAvailable": true,
+    "amenities": [
+      "Individual Climate Control AC",
+      "Complimentary Himalayan Mineral Water",
+      "Electric Kettle with Premium Tea & Coffee Bar",
+      "High-speed Dual-band Wi-Fi (150 Mbps)",
+      "Tata Play HD Smart TV with Premium Channels",
+      "Modern Ensuite Shower with 24/7 Hot Water"
+    ]
+  },
+  {
+    "roomNo": 102,
+    "category": "Standard",
+    "basePrice": 3500,
+    "capacity": 2,
+    "isAvailable": true,
+    "amenities": [
+      "Individual Climate Control AC",
+      "Complimentary Himalayan Mineral Water",
+      "Electric Kettle with Premium Tea & Coffee Bar",
+      "High-speed Dual-band Wi-Fi (150 Mbps)",
+      "Tata Play HD Smart TV with Premium Channels",
+      "Modern Ensuite Shower with 24/7 Hot Water"
+    ]
+  },
+  {
+    "roomNo": 103,
+    "category": "Standard",
+    "basePrice": 3500,
+    "capacity": 2,
+    "isAvailable": true,
+    "amenities": [
+      "Individual Climate Control AC",
+      "Complimentary Himalayan Mineral Water",
+      "Electric Kettle with Premium Tea & Coffee Bar",
+      "High-speed Dual-band Wi-Fi (150 Mbps)",
+      "Tata Play HD Smart TV with Premium Channels",
+      "Modern Ensuite Shower with 24/7 Hot Water"
+    ]
+  },
+  {
+    "roomNo": 104,
+    "category": "Standard",
+    "basePrice": 3500,
+    "capacity": 2,
+    "isAvailable": true,
+    "amenities": [
+      "Individual Climate Control AC",
+      "Complimentary Himalayan Mineral Water",
+      "Electric Kettle with Premium Tea & Coffee Bar",
+      "High-speed Dual-band Wi-Fi (150 Mbps)",
+      "Tata Play HD Smart TV with Premium Channels",
+      "Modern Ensuite Shower with 24/7 Hot Water"
+    ]
+  },
+  {
+    "roomNo": 201,
+    "category": "Deluxe",
+    "basePrice": 6500,
+    "capacity": 3,
+    "isAvailable": true,
+    "amenities": [
+      "Central AC with Ambient Temperature Control",
+      "Tata Play 4K UHD Smart TV with Voice Remote",
+      "Premium Electric Kettle & Local Indian Chai Setup",
+      "Forest Essentials Ayurvedic Toiletries Set",
+      "Private Balcony with Scenic Foothill Views",
+      "Complimentary Multi-cuisine Buffet Breakfast",
+      "Durable In-room Electronic Safety Vault"
+    ]
+  },
+  {
+    "roomNo": 202,
+    "category": "Deluxe",
+    "basePrice": 6500,
+    "capacity": 3,
+    "isAvailable": true,
+    "amenities": [
+      "Central AC with Ambient Temperature Control",
+      "Tata Play 4K UHD Smart TV with Voice Remote",
+      "Premium Electric Kettle & Local Indian Chai Setup",
+      "Forest Essentials Ayurvedic Toiletries Set",
+      "Private Balcony with Scenic Foothill Views",
+      "Complimentary Multi-cuisine Buffet Breakfast",
+      "Durable In-room Electronic Safety Vault"
+    ]
+  },
+  {
+    "roomNo": 203,
+    "category": "Deluxe",
+    "basePrice": 6500,
+    "capacity": 3,
+    "isAvailable": true,
+    "amenities": [
+      "Central AC with Ambient Temperature Control",
+      "Tata Play 4K UHD Smart TV with Voice Remote",
+      "Premium Electric Kettle & Local Indian Chai Setup",
+      "Forest Essentials Ayurvedic Toiletries Set",
+      "Private Balcony with Scenic Foothill Views",
+      "Complimentary Multi-cuisine Buffet Breakfast",
+      "Durable In-room Electronic Safety Vault"
+    ]
+  },
+  {
+    "roomNo": 301,
+    "category": "Suite",
+    "basePrice": 12000,
+    "capacity": 4,
+    "isAvailable": true,
+    "amenities": [
+      "Expansive Two-Module Living Suite with Dining Area",
+      "Centralized Quiet-run Climate Control AC",
+      "Forest Essentials Luxury Spa Wellness Hamper",
+      "Dedicated 24/7 Personal Butler On-Call",
+      "Nespresso Espresso Coffee Station & Fine Tea Bar",
+      "Walk-in Italian Marble Rain Shower & Deep Tub",
+      "Complimentary VIP Club Lounge High-Tea spreads",
+      "Complimentary Luxury Sedan Airport Shuttle service"
+    ]
+  },
+  {
+    "roomNo": 302,
+    "category": "Suite",
+    "basePrice": 12000,
+    "capacity": 4,
+    "isAvailable": true,
+    "amenities": [
+      "Expansive Two-Module Living Suite with Dining Area",
+      "Centralized Quiet-run Climate Control AC",
+      "Forest Essentials Luxury Spa Wellness Hamper",
+      "Dedicated 24/7 Personal Butler On-Call",
+      "Nespresso Espresso Coffee Station & Fine Tea Bar",
+      "Walk-in Italian Marble Rain Shower & Deep Tub",
+      "Complimentary VIP Club Lounge High-Tea spreads",
+      "Complimentary Luxury Sedan Airport Shuttle service"
+    ]
+  }
+]
